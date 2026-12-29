@@ -74,10 +74,16 @@ This threshold is configurable according to the intended storage requirements.
 
 Hardware prototype and basic monitoring functionality implemented.
 
+## Contributors
+
+- [Dhruv Tiple](https://github.com/dhruvtiple)
+- [Chaitanya](https://github.com/chaitanya-k36)
+
 ## Author
 
 Dhruv Tiple
 
 ---
+
 
 If you find this project useful, feel free to explore the code and suggest improvements.
